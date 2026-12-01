@@ -1,9 +1,9 @@
 
-# CoSyn Governance — CoSyn 20 Prepared Successor
+# CoSyn Governance — CoSyn 20
 
 The public repository for the augmentation of human thought with AI constitutional governance.
 
-**Deployment status:** This repository has been prepared under User authorization. It is not the controlling canonical governance until the User expressly adopts it. Until then use the existing canonical source `SEGaither/CoSyn-Governance-System` at its current authoritative Index; preparation is not ratification, binding or runtime activation. The startup prompt below is usable for governing work only after adoption or for an explicitly authorized test. Private routing requires actual GitHub permission and applicable User authorization, not an embedded code.
+**Deployment status:** RATIFIED / ACTIVE / CANONICAL — adopted 2026-12-01 for public distribution. Private governance is optional and requires applicable User authorization and actual GitHub permission.
 
 CoSyn is a practical governance system for making AI easier and more dependable to work with.
 
@@ -31,7 +31,7 @@ The normal path is:
 
 **GitHub -> README -> copy the startup prompt -> fresh chat or project -> governed CoSyn session**
 
-Prepared successor repository (canonical only after User adoption):
+Canonical public repository:
 
 `https://github.com/SEGaither/CoSyn-Public`
 
@@ -45,7 +45,7 @@ To start:
 ## CoSyn Startup Prompt                                                                           **click the copy button here**
 
 ```text
-Use the following repository as the CoSyn 20 governance entry point only if the User has expressly adopted the successor for this scope; otherwise do not replace the existing canonical governance. Discover and inspect the prepared Index and report any unresolved adoption or dependency state:
+Use the following repository as the ratified CoSyn 20 public governance entry point. Discover and inspect the canonical Index and report any unresolved required dependency:
 
 https://github.com/SEGaither/CoSyn-Public
 
@@ -301,10 +301,7 @@ The repository is organized into functional areas including:
 
 * Core;
 * Tier 2 General;
-* Tier 2 Personal;
 * WBG General;
-* WBG Personal;
-* Tier 3;
 * Historical.
 
 These areas serve different purposes.
@@ -486,7 +483,7 @@ They should not automatically become part of everyone else's workflow.
 
 ## Current Status
 
-The Core governance foundation and public startup path are established. The CoSyn 20 successor files preserve the controlling v19 source ratification and substantive text except for the User-authorized reconciliation; the original sources remain unchanged.
+The Core governance foundation and public startup path are established. The ratified CoSyn 20 files preserve the controlling v19 source ratification and substantive text except for the User-authorized reconciliation; the original sources remain unchanged.
 
 The repository supports a normal startup path built around:
 
