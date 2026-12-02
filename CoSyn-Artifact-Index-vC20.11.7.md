@@ -1,11 +1,12 @@
-# CoSyn Artifact Index — vC20.10.7
+# CoSyn Artifact Index — vC20.11.7
 
-**Artifact:** `CoSyn-Artifact-Index-vC20.10.7.md`  
-**Filename version:** vC20.10.7 (User-designated major generation 20; AI counter advanced 9 to 10; author counter remains 7)  
+**Artifact:** `CoSyn-Artifact-Index-vC20.11.7.md`  
+**Filename version:** vC20.11.7 (User-designated major generation 20; AI counter advanced 10 to 11; author counter remains 7)  
 **Status:** RATIFIED / ACTIVE / CANONICAL — USER ADOPTION 2026-12-01  
 **Date:** 2026-12-01  
 **Migration parent:** `SEGaither/CoSyn-Governance-System:CoSyn-Artifact-Index-vC19.8.7.md`, commit `601c68acb779e47e6293e479fe6d70a3da3a8c16`, blob `d78c5e84c9a6ed4c179e074ad922a9f4e41255fd`. Source status was RATIFIED / ACTIVE / CANONICAL. The source was superseded by explicit User adoption on 2026-12-01.  
-**Immediate revision parent:** `CoSyn-Artifact-Index-v20.9.7.md`, Git blob `91127534f2ea040825dcb32409e1d2914546ffa1` at commit `baed2f1e1f23cfdfdb79c095799877c4cb6126f7`; WBG and ATTAS source reconciliation approved 2026-12-01.  
+**Immediate revision parent:** `CoSyn-Artifact-Index-vC20.10.7.md`, Git blob `bdab8dad2cb60243cdc344d290206a85bd2b678f` at commit `43232182c08ca43d3f705c2cad8a944c56827e37`.
+**Revision basis:** User explicitly ratified and directed the AI to index and install Guppi vC20.3.2 in both public and private repositories on 2026-12-01; predecessor vC20.2.2 and the prior Index are preserved as historical evidence. No other route is changed.  
 **Canonical public repository:** https://github.com/SEGaither/CoSyn-Public  
 **Canonical private repository:** https://github.com/SEGaither/CoSyn-Private  
 **Purpose:** Identify the minimum applicable source files for the current task under the adopted CoSyn 20 governance. This is a routing directory, not a repository-maintenance ledger.
@@ -35,7 +36,7 @@ Public paths are relative to `SEGaither/CoSyn-Public`. Paths prefixed `SEGaither
 | `Core/CoSyn-Constitution-vC20.2.2.md` | BOUND-BASELINE | PROJECT-CACHE | CoSyn constitutional baseline; objective continuity §5.6 | — |
 | `Core/CoSyn-Governor-vC20.1.2.md` | BOUND-BASELINE | PROJECT-CACHE | Persona governance baseline | Current Constitution (Core route) |
 | `Core/CoSyn-Architect-vC20.1.2.md` | BOUND-BASELINE | PROJECT-CACHE | Stack/authority and routing baseline | Current Constitution and Governor (Core routes) |
-| `Tier 2 General/CoSyn-Guppi-vC20.2.2.md` | CONDITIONAL | PROJECT-CACHE | Guppi is User-selected lead, or default when no other lead designated; preserve approved persona rebind | Current Constitution §5.6; Work Session Management §13.1 when applicable |
+| `Tier 2 General/CoSyn-Guppi-vC20.3.2.md` | CONDITIONAL | PROJECT-CACHE | Guppi is User-selected lead, or default when no other lead designated; preserve approved persona rebind; identical private mirror at `SEGaither/CoSyn-Private:Tier 2 Personal/CoSyn-Guppi-vC20.3.2.md` | Current Constitution §5.6; Work Session Management §13.1 when applicable |
 | `SEGaither/CoSyn-Private:Tier 2 Personal/CoSyn-Personal-Response-Instructions-vC20.1.1.md` | BOUND-BASELINE | PROJECT-CACHE | Cross-project response rules | — |
 | `Tier 2 General/CoSyn-Zero-vC20.4.1.md` | CONDITIONAL | PROJECT-CACHE | Zero is User-designated lead; engineering scope and objective-based reasoning §5.1; identical private mirror at `SEGaither/CoSyn-Private:Tier 2 Personal/CoSyn-Zero-vC20.4.1.md` | Current Constitution §5.6; Work Session Management §13.1 when applicable |
 | `SEGaither/CoSyn-Private:Tier 2 Personal/CoSyn-Ziggy-vC20.1.1.md` | CONDITIONAL | PROJECT-CACHE | Ziggy requested; reflective reasoning, personal judgment, continuity-aware self-improvement | — |
@@ -92,7 +93,7 @@ Public paths are relative to `SEGaither/CoSyn-Public`. Paths prefixed `SEGaither
 ## 3. Available but not automatically authoritative
 
 - Guppi and Zero have intentionally identical public and private copies; use the applicable public route, not both copies as competing persona authority. Do not activate Guppi in place of a different User-designated lead. Retain the ratified preventive persona-rebind controls; no runtime benefit/cost determination was made.
-- Superseded Index and Zero source files are preserved privately under `Historical/Superseded Artifact Index/`, `Historical/Source Baselines/` and `Historical/Superseded Personas/`. Their original version and ratification labels are historical, not current.
+- Superseded Index and persona source files are preserved privately under `Historical/Superseded Artifact Index/`, `Historical/Source Baselines/` and `Historical/Superseded Personas/`. Their original version and ratification labels are historical, not current.
 - The consolidated Checkpoint artifact governs the former provenance/verbatim and end-session package functions. Do not reactivate superseded workflows. Generic Provenance Workflow retains its distinct scope.
 - ATTAS canon: `SEGaither/CoSyn-Private:Tier 3 Personal/ATTAS/attas-canon-v1.1.3-ratified.md` is the exact recovered Author-ratified 2026-09-21 source (original Git blob `d1b4ef361b5dc1f6b98d41649b017e126a556ef8`). It explicitly supersedes v1.1.2. The earlier migrated v20.1.1 record is retained under private `Historical/Superseded ATTAS/`. Do not infer new canon or substitute a stale manuscript for current controlling sources.
 - `Candidates/` in either repository holds inherited unratified or unresolved controls and templates. Presence, version numbers and migration do not authorize their activation. The unindexed Universal Project Instructions and response-behavior profile are preserved as candidate references, not promoted.
