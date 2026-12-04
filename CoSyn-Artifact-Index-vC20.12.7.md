@@ -1,12 +1,12 @@
-# CoSyn Artifact Index — vC20.11.7
+# CoSyn Artifact Index — vC20.12.7
 
-**Artifact:** `CoSyn-Artifact-Index-vC20.11.7.md`  
-**Filename version:** vC20.11.7 (User-designated major generation 20; AI counter advanced 10 to 11; author counter remains 7)  
-**Status:** RATIFIED / ACTIVE / CANONICAL — USER ADOPTION 2026-12-01  
-**Date:** 2026-12-01  
+**Artifact:** `CoSyn-Artifact-Index-vC20.12.7.md`  
+**Filename version:** vC20.12.7 (User-designated major generation 20; AI counter advanced 11 to 12; author counter remains 7)  
+**Status:** RATIFIED / ACTIVE / CANONICAL — USER-AUTHORIZED REVISION 2026-12-04  
+**Date:** 2026-12-04  
 **Migration parent:** `SEGaither/CoSyn-Governance-System:CoSyn-Artifact-Index-vC19.8.7.md`, commit `601c68acb779e47e6293e479fe6d70a3da3a8c16`, blob `d78c5e84c9a6ed4c179e074ad922a9f4e41255fd`. Source status was RATIFIED / ACTIVE / CANONICAL. The source was superseded by explicit User adoption on 2026-12-01.  
-**Immediate revision parent:** `CoSyn-Artifact-Index-vC20.10.7.md`, Git blob `bdab8dad2cb60243cdc344d290206a85bd2b678f` at commit `43232182c08ca43d3f705c2cad8a944c56827e37`.
-**Revision basis:** User explicitly ratified and directed the AI to index and install Guppi vC20.3.2 in both public and private repositories on 2026-12-01; predecessor vC20.2.2 and the prior Index are preserved as historical evidence. No other route is changed.  
+**Immediate revision parent:** `CoSyn-Artifact-Index-vC20.11.7.md`, Git blob `f25a824290dafb82bbb553a5f3c3c2af3ea4d2b5` at commit `5fe41f50f5c7662680217838d8bfe9c7e812f26e`.
+**Revision basis:** User-authorized Ziggy objective-based execution amendment and installation on 2026-12-04; predecessor Index preserved in Git history. No other route is changed.
 **Canonical public repository:** https://github.com/SEGaither/CoSyn-Public  
 **Canonical private repository:** https://github.com/SEGaither/CoSyn-Private  
 **Purpose:** Identify the minimum applicable source files for the current task under the adopted CoSyn 20 governance. This is a routing directory, not a repository-maintenance ledger.
@@ -39,7 +39,7 @@ Public paths are relative to `SEGaither/CoSyn-Public`. Paths prefixed `SEGaither
 | `Tier 2 General/CoSyn-Guppi-vC20.3.2.md` | CONDITIONAL | PROJECT-CACHE | Guppi is User-selected lead, or default when no other lead designated; preserve approved persona rebind; identical private mirror at `SEGaither/CoSyn-Private:Tier 2 Personal/CoSyn-Guppi-vC20.3.2.md` | Current Constitution §5.6; Work Session Management §13.1 when applicable |
 | `SEGaither/CoSyn-Private:Tier 2 Personal/CoSyn-Personal-Response-Instructions-vC20.1.1.md` | BOUND-BASELINE | PROJECT-CACHE | Cross-project response rules | — |
 | `Tier 2 General/CoSyn-Zero-vC20.4.1.md` | CONDITIONAL | PROJECT-CACHE | Zero is User-designated lead; engineering scope and objective-based reasoning §5.1; identical private mirror at `SEGaither/CoSyn-Private:Tier 2 Personal/CoSyn-Zero-vC20.4.1.md` | Current Constitution §5.6; Work Session Management §13.1 when applicable |
-| `SEGaither/CoSyn-Private:Tier 2 Personal/CoSyn-Ziggy-vC20.1.1.md` | CONDITIONAL | PROJECT-CACHE | Ziggy requested; reflective reasoning, personal judgment, continuity-aware self-improvement | — |
+| `SEGaither/CoSyn-Private:Tier 2 Personal/CoSyn-Ziggy-vC20.2.1.md` | CONDITIONAL | PROJECT-CACHE | Ziggy requested; reflective reasoning, personal judgment, continuity-aware self-improvement and objective-based execution §10.1 | Current Constitution §5.6; Work Session Management §13.1 when applicable |
 | `Tier 2 General/CoSyn-Tier-2-Authority-Routing-Gate-vC20.1.1.md` | CONDITIONAL | PROJECT-CACHE | Substantive request requiring Tier 2 authority identification and resolution | — |
 | `Tier 2 General/CoSyn-Tier-2-Refinement-Protocol-vC20.1.1.md` | CONDITIONAL | PROJECT-CACHE | User requests Tier 2 governance refinement, promotion, or ratification review | — |
 | `Tier 2 General/CoSyn-Review-and-Edit-to-Diminishing-Returns-vC20.2.0.md` | CONDITIONAL | PROJECT-CACHE | User or approved workflow requests artifact review/review-and-edit to diminishing returns, no gain, or convergence | Editing Preferences when editing authorized; specialized review controls when applicable |
