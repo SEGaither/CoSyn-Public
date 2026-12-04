@@ -1,17 +1,19 @@
-# CoSyn Artifact Index — vC20.12.7
+# CoSyn Artifact Index — vC20.13.7
 
-**Artifact:** `CoSyn-Artifact-Index-vC20.12.7.md`  
-**Filename version:** vC20.12.7 (User-designated major generation 20; AI counter advanced 11 to 12; author counter remains 7)  
-**Status:** RATIFIED / ACTIVE / CANONICAL — USER-AUTHORIZED REVISION 2026-12-04  
+**Artifact:** `CoSyn-Artifact-Index-vC20.13.7.md`  
+**Filename version:** vC20.13.7 (AI counter advanced; generation and author counter preserved)
+**Status:** RATIFIED / ACTIVE / CANONICAL — User-authorized revision 2026-12-04
+**Immediate revision parent:** `SEGaither/CoSyn-Public:CoSyn-Artifact-Index-vC20.12.7.md`, commit `d7cd3501f39a3bcc2885f8ba4df1035cc3f58184`, blob `77204620734408f5b4cdb0e0bca13e7847b2d345`.
+**Revision basis:** AI-authored OBR reconciliation, 2026-12-04; User approved architecture, accepted the final OBR package, and authorized installation on 2026-12-04. Prior ratification and revision records remain historical evidence.
 **Date:** 2026-12-04  
 **Migration parent:** `SEGaither/CoSyn-Governance-System:CoSyn-Artifact-Index-vC19.8.7.md`, commit `601c68acb779e47e6293e479fe6d70a3da3a8c16`, blob `d78c5e84c9a6ed4c179e074ad922a9f4e41255fd`. Source status was RATIFIED / ACTIVE / CANONICAL. The source was superseded by explicit User adoption on 2026-12-01.  
-**Immediate revision parent:** `CoSyn-Artifact-Index-vC20.11.7.md`, Git blob `f25a824290dafb82bbb553a5f3c3c2af3ea4d2b5` at commit `5fe41f50f5c7662680217838d8bfe9c7e812f26e`.
-**Revision basis:** User-authorized Ziggy objective-based execution amendment and installation on 2026-12-04; predecessor Index preserved in Git history. No other route is changed.
+**Previous revision parent (historical):** `CoSyn-Artifact-Index-vC20.11.7.md`, Git blob `f25a824290dafb82bbb553a5f3c3c2af3ea4d2b5` at commit `5fe41f50f5c7662680217838d8bfe9c7e812f26e`.
+**Previous revision basis (historical):** User-authorized Ziggy objective-based execution amendment and installation on 2026-12-04; predecessor Index preserved in Git history. No other route is changed.
 **Canonical public repository:** https://github.com/SEGaither/CoSyn-Public  
 **Canonical private repository:** https://github.com/SEGaither/CoSyn-Private  
 **Purpose:** Identify the minimum applicable source files for the current task under the adopted CoSyn 20 governance. This is a routing directory, not a repository-maintenance ledger.
 
-This Index is the sole canonical CoSyn 20 routing directory in the public root. The User ratified and adopted the reconciled operating set on 2026-12-01 for public distribution and authorized personal use respectively. Installation does not establish bind success, runtime activation, or ratification of excluded candidates. Historical source ratifications remain evidence; the original CoSyn 19 repositories remain unchanged.
+This Index is the sole canonical CoSyn 20 routing directory in the public root. The User approved and authorized installation of this OBR successor on 2026-12-04. The User ratified and adopted the reconciled CoSyn 20 operating set on 2026-12-01 for public distribution and authorized personal use respectively. Installation does not establish bind success, runtime activation, or ratification of excluded candidates. Historical source ratifications remain evidence; the original CoSyn 19 repositories remain unchanged.
 
 ## 1. Binding and tolerant routing rules
 
@@ -33,19 +35,20 @@ Public paths are relative to `SEGaither/CoSyn-Public`. Paths prefixed `SEGaither
 
 | Artifact / exact repository path | Load | Cache | Task trigger | Direct known dependencies |
 |---|---|---|---|---|
-| `Core/CoSyn-Constitution-vC20.2.2.md` | BOUND-BASELINE | PROJECT-CACHE | CoSyn constitutional baseline; objective continuity §5.6 | — |
+| `Core/CoSyn-Constitution-vC20.3.2.md` | BOUND-BASELINE | PROJECT-CACHE | CoSyn constitutional baseline; objective continuity §5.6 | — |
 | `Core/CoSyn-Governor-vC20.1.2.md` | BOUND-BASELINE | PROJECT-CACHE | Persona governance baseline | Current Constitution (Core route) |
 | `Core/CoSyn-Architect-vC20.1.2.md` | BOUND-BASELINE | PROJECT-CACHE | Stack/authority and routing baseline | Current Constitution and Governor (Core routes) |
-| `Tier 2 General/CoSyn-Guppi-vC20.3.2.md` | CONDITIONAL | PROJECT-CACHE | Guppi is User-selected lead, or default when no other lead designated; preserve approved persona rebind; identical private mirror at `SEGaither/CoSyn-Private:Tier 2 Personal/CoSyn-Guppi-vC20.3.2.md` | Current Constitution §5.6; Work Session Management §13.1 when applicable |
+| `Tier 2 General/CoSyn-Guppi-vC20.4.2.md` | CONDITIONAL | PROJECT-CACHE | Guppi is User-selected lead, or default when no other lead designated; preserve approved persona rebind; identical private mirror at `SEGaither/CoSyn-Private:Tier 2 Personal/CoSyn-Guppi-vC20.4.2.md` | Current Constitution §5.6; current indexed Tier 2 OBR and Work Session Management §13.1 when materially applicable |
 | `SEGaither/CoSyn-Private:Tier 2 Personal/CoSyn-Personal-Response-Instructions-vC20.1.1.md` | BOUND-BASELINE | PROJECT-CACHE | Cross-project response rules | — |
-| `Tier 2 General/CoSyn-Zero-vC20.4.1.md` | CONDITIONAL | PROJECT-CACHE | Zero is User-designated lead; engineering scope and objective-based reasoning §5.1; identical private mirror at `SEGaither/CoSyn-Private:Tier 2 Personal/CoSyn-Zero-vC20.4.1.md` | Current Constitution §5.6; Work Session Management §13.1 when applicable |
-| `SEGaither/CoSyn-Private:Tier 2 Personal/CoSyn-Ziggy-vC20.2.1.md` | CONDITIONAL | PROJECT-CACHE | Ziggy requested; reflective reasoning, personal judgment, continuity-aware self-improvement and objective-based execution §10.1 | Current Constitution §5.6; Work Session Management §13.1 when applicable |
+| `Tier 2 General/CoSyn-Objective-Based-Reasoning-vC20.0.0.md` | CONDITIONAL | PROJECT-CACHE | Explicit `OBR` or `obr` command; materially consequential or ambiguous objective comprehension, reasoning, adaptation, verification, or retrospective behavioral assessment; ordinary clear tasks do not require separate loading | Current Constitution, especially §5.6 |
+| `Tier 2 General/CoSyn-Zero-vC20.5.1.md` | CONDITIONAL | PROJECT-CACHE | Zero is User-designated lead; engineering scope and objective-based reasoning §5.1; identical private mirror at `SEGaither/CoSyn-Private:Tier 2 Personal/CoSyn-Zero-vC20.5.1.md` | Current Constitution §5.6; current indexed Tier 2 OBR and Work Session Management §13.1 when materially applicable |
+| `SEGaither/CoSyn-Private:Tier 2 Personal/CoSyn-Ziggy-vC20.3.1.md` | CONDITIONAL | PROJECT-CACHE | Ziggy requested; reflective reasoning, personal judgment, continuity-aware self-improvement and objective-based execution §10.1 | Current Constitution §5.6; current indexed Tier 2 OBR and Work Session Management §13.1 when materially applicable |
 | `Tier 2 General/CoSyn-Tier-2-Authority-Routing-Gate-vC20.1.1.md` | CONDITIONAL | PROJECT-CACHE | Substantive request requiring Tier 2 authority identification and resolution | — |
 | `Tier 2 General/CoSyn-Tier-2-Refinement-Protocol-vC20.1.1.md` | CONDITIONAL | PROJECT-CACHE | User requests Tier 2 governance refinement, promotion, or ratification review | — |
 | `Tier 2 General/CoSyn-Review-and-Edit-to-Diminishing-Returns-vC20.2.0.md` | CONDITIONAL | PROJECT-CACHE | User or approved workflow requests artifact review/review-and-edit to diminishing returns, no gain, or convergence | Editing Preferences when editing authorized; specialized review controls when applicable |
 | `Tier 2 General/CoSyn-Provenance-Workflow-vC20.1.1.md` | CONDITIONAL | PROJECT-CACHE | Generic provenance creation or maintenance, except functions governed by consolidated Checkpoint | — |
 | `Tier 2 General/CoSyn-Checkpoint-vC20.2.1.md` | CONDITIONAL | PROJECT-CACHE | `checkpoint` invocation; provenance checkpoints, living verbatim session records, end-session continuation packages, and related continuity management | Current Constitution; File Versioning Instructions when applicable |
-| `Tier 2 General/CoSyn-Work-Session-Management-vC20.2.2.md` | CONDITIONAL | PROJECT-CACHE | Consequential or continuity-sensitive work; the User-designated lead coordinates; Guppi is default only | Current Constitution; applicable lead persona; Git Repository Change Safety Protocol when relevant |
+| `Tier 2 General/CoSyn-Work-Session-Management-vC20.3.2.md` | CONDITIONAL | PROJECT-CACHE | Consequential or continuity-sensitive work; the User-designated lead coordinates; Guppi is default only | Current Constitution; applicable lead persona; current indexed Tier 2 OBR when materially applicable; Git Repository Change Safety Protocol when relevant |
 | `Tier 2 General/CoSyn-Git-Repository-Change-Safety-Protocol-vC20.1.1.md` | CONDITIONAL | SESSION-ONLY | Git inspection or mutation, commits, branches, history, reset/push | — |
 | `Tier 2 General/CoSyn-File-Versioning-Instructions-vC20.2.1.md` | CONDITIONAL | PROJECT-CACHE | Creating or revising versioned files; canonical designation, lineage, version indexes, provenance | — |
 | `Tier 2 General/CoSyn-GPT-Compute-Conservation-vC20.1.1.md` | CONDITIONAL | PROJECT-CACHE | Execute an already approved/established plan in ChatGPT | — |
