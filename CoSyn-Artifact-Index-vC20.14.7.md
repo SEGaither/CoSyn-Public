@@ -1,11 +1,11 @@
-# CoSyn Artifact Index — vC20.13.7
+# CoSyn Artifact Index — vC20.14.7
 
-**Artifact:** `CoSyn-Artifact-Index-vC20.13.7.md`  
-**Filename version:** vC20.13.7 (AI counter advanced; generation and author counter preserved)
-**Status:** RATIFIED / ACTIVE / CANONICAL — User-authorized revision 2026-12-04
-**Immediate revision parent:** `SEGaither/CoSyn-Public:CoSyn-Artifact-Index-vC20.12.7.md`, commit `d7cd3501f39a3bcc2885f8ba4df1035cc3f58184`, blob `77204620734408f5b4cdb0e0bca13e7847b2d345`.
-**Revision basis:** AI-authored OBR reconciliation, 2026-12-04; User approved architecture, accepted the final OBR package, and authorized installation on 2026-12-04. Prior ratification and revision records remain historical evidence.
-**Date:** 2026-12-04  
+**Artifact:** `CoSyn-Artifact-Index-vC20.14.7.md`  
+**Filename version:** vC20.14.7 (AI counter advanced; generation and author counter preserved)
+**Status:** RATIFIED / ACTIVE / CANONICAL — User-authorized revision 2026-12-06
+**Immediate revision parent:** `SEGaither/CoSyn-Public:CoSyn-Artifact-Index-vC20.13.7.md`, commit `4571901c268095b21c4962ee4db6d8d99f88c27c`, blob `d8d34cd722244e031a1f1f69ec77b9b85b7d6f52`.
+**Revision basis:** AI-authored registration of the User-authorized CoSyn Context Monitor prompt, 2026-12-06. The preceding OBR reconciliation and installation authorization of 2026-12-04 remain unchanged. No other route is changed.
+**Date:** 2026-12-06  
 **Migration parent:** `SEGaither/CoSyn-Governance-System:CoSyn-Artifact-Index-vC19.8.7.md`, commit `601c68acb779e47e6293e479fe6d70a3da3a8c16`, blob `d78c5e84c9a6ed4c179e074ad922a9f4e41255fd`. Source status was RATIFIED / ACTIVE / CANONICAL. The source was superseded by explicit User adoption on 2026-12-01.  
 **Previous revision parent (historical):** `CoSyn-Artifact-Index-vC20.11.7.md`, Git blob `f25a824290dafb82bbb553a5f3c3c2af3ea4d2b5` at commit `5fe41f50f5c7662680217838d8bfe9c7e812f26e`.
 **Previous revision basis (historical):** User-authorized Ziggy objective-based execution amendment and installation on 2026-12-04; predecessor Index preserved in Git history. No other route is changed.
@@ -13,7 +13,7 @@
 **Canonical private repository:** https://github.com/SEGaither/CoSyn-Private  
 **Purpose:** Identify the minimum applicable source files for the current task under the adopted CoSyn 20 governance. This is a routing directory, not a repository-maintenance ledger.
 
-This Index is the sole canonical CoSyn 20 routing directory in the public root. The User approved and authorized installation of this OBR successor on 2026-12-04. The User ratified and adopted the reconciled CoSyn 20 operating set on 2026-12-01 for public distribution and authorized personal use respectively. Installation does not establish bind success, runtime activation, or ratification of excluded candidates. Historical source ratifications remain evidence; the original CoSyn 19 repositories remain unchanged.
+This Index is the sole canonical CoSyn 20 routing directory in the public root. The User approved and authorized installation of the OBR predecessor on 2026-12-04 and directed registration of the Context Monitor prompt on 2026-12-06. The User ratified and adopted the reconciled CoSyn 20 operating set on 2026-12-01 for public distribution and authorized personal use respectively. Installation does not establish bind success, runtime activation, or ratification of excluded candidates. Historical source ratifications remain evidence; the original CoSyn 19 repositories remain unchanged.
 
 ## 1. Binding and tolerant routing rules
 
@@ -55,6 +55,7 @@ Public paths are relative to `SEGaither/CoSyn-Public`. Paths prefixed `SEGaither
 | `Tier 2 General/CoSyn-CCT-Prompt-Building-Directions-vC20.1.1.md` | CONDITIONAL | SESSION-ONLY | Claude Code TUI prompt design, refinement, debugging, or execution-prompt preparation | — |
 | `Tier 2 General/CoSyn-PowerShell-Script-Writing-Instructions-vC20.1.1.md` | CONDITIONAL | SESSION-ONLY | Writing executable PowerShell scripts for user | — |
 | `SEGaither/CoSyn-Private:prompts/CoSyn-PowerShell-Script-Development-Prompt-vC20.1.1.md` | ON-REQUEST | SESSION-ONLY | User invokes the PowerShell Script Development Prompt or requests its guided script-development workflow | Tier 2 General PowerShell Script-Writing Instructions (applicable) |
+| `prompts/CoSyn-Context-Monitor-Prompt-v1.0.0.md` | ON-REQUEST | SESSION-ONLY | Explicit `Run the CoSyn Context Monitor` or request for the graphical context-pressure and functional-effectiveness self-assessment; assessment only | — |
 | `Tier 2 General/CoSyn-Lock-vC20.1.1.md` | ON-REQUEST | SESSION-ONLY | User invokes `Lock` | — |
 | `SEGaither/CoSyn-Private:Tier 2 Personal/CoSyn-Editing-Preferences-vC20.1.1.md` | CONDITIONAL | PROJECT-CACHE | Editing existing user artifacts with preservation/version instructions | — |
 | `SEGaither/CoSyn-Private:Tier 2 Personal/CoSyn-User-Cognitive-and-Working-Profile-vC20.1.1.md` | CONDITIONAL | PROJECT-CACHE | User-specific cognitive/working-style adaptation when material to task or collaboration | — |
