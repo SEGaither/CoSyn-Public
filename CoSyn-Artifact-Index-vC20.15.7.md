@@ -1,11 +1,13 @@
-# CoSyn Artifact Index — vC20.14.7
+# CoSyn Artifact Index — vC20.15.7
 
-**Artifact:** `CoSyn-Artifact-Index-vC20.14.7.md`  
-**Filename version:** vC20.14.7 (AI counter advanced; generation and author counter preserved)
-**Status:** RATIFIED / ACTIVE / CANONICAL — User-authorized revision 2026-12-06
-**Immediate revision parent:** `SEGaither/CoSyn-Public:CoSyn-Artifact-Index-vC20.13.7.md`, commit `4571901c268095b21c4962ee4db6d8d99f88c27c`, blob `d8d34cd722244e031a1f1f69ec77b9b85b7d6f52`.
-**Revision basis:** AI-authored registration of the User-authorized CoSyn Context Monitor prompt, 2026-12-06. The preceding OBR reconciliation and installation authorization of 2026-12-04 remain unchanged. No other route is changed.
-**Date:** 2026-12-06  
+**Artifact:** `CoSyn-Artifact-Index-vC20.15.7.md`  
+**Filename version:** vC20.15.7 (AI counter advanced; generation and author counter preserved)
+**Status:** RATIFIED / ACTIVE / CANONICAL — User-authorized revision 2026-12-07
+**Immediate revision parent:** `SEGaither/CoSyn-Public:CoSyn-Artifact-Index-vC20.14.7.md`, commit `824da60acdf9cb2cc1b743d861f6976a1a2cf16e`, blob `e5e57cf82acc1fb8f8fb58e34d1d68d97c5192a6`.
+**Revision basis:** AI-authored registration of the User-approved EOS clarification in Checkpoint vC20.3.1, 2026-12-07. No other route is changed.
+**Previous revision parent (historical; Context Monitor registration):** `SEGaither/CoSyn-Public:CoSyn-Artifact-Index-vC20.13.7.md`, commit `4571901c268095b21c4962ee4db6d8d99f88c27c`, blob `d8d34cd722244e031a1f1f69ec77b9b85b7d6f52`.
+**Previous revision basis (historical; Context Monitor registration):** AI-authored registration of the User-authorized CoSyn Context Monitor prompt, 2026-12-06. The preceding OBR reconciliation and installation authorization of 2026-12-04 remain unchanged. No other route is changed.
+**Date:** 2026-12-07  
 **Migration parent:** `SEGaither/CoSyn-Governance-System:CoSyn-Artifact-Index-vC19.8.7.md`, commit `601c68acb779e47e6293e479fe6d70a3da3a8c16`, blob `d78c5e84c9a6ed4c179e074ad922a9f4e41255fd`. Source status was RATIFIED / ACTIVE / CANONICAL. The source was superseded by explicit User adoption on 2026-12-01.  
 **Previous revision parent (historical):** `CoSyn-Artifact-Index-vC20.11.7.md`, Git blob `f25a824290dafb82bbb553a5f3c3c2af3ea4d2b5` at commit `5fe41f50f5c7662680217838d8bfe9c7e812f26e`.
 **Previous revision basis (historical):** User-authorized Ziggy objective-based execution amendment and installation on 2026-12-04; predecessor Index preserved in Git history. No other route is changed.
@@ -47,7 +49,7 @@ Public paths are relative to `SEGaither/CoSyn-Public`. Paths prefixed `SEGaither
 | `Tier 2 General/CoSyn-Tier-2-Refinement-Protocol-vC20.1.1.md` | CONDITIONAL | PROJECT-CACHE | User requests Tier 2 governance refinement, promotion, or ratification review | — |
 | `Tier 2 General/CoSyn-Review-and-Edit-to-Diminishing-Returns-vC20.2.0.md` | CONDITIONAL | PROJECT-CACHE | User or approved workflow requests artifact review/review-and-edit to diminishing returns, no gain, or convergence | Editing Preferences when editing authorized; specialized review controls when applicable |
 | `Tier 2 General/CoSyn-Provenance-Workflow-vC20.1.1.md` | CONDITIONAL | PROJECT-CACHE | Generic provenance creation or maintenance, except functions governed by consolidated Checkpoint | — |
-| `Tier 2 General/CoSyn-Checkpoint-vC20.2.1.md` | CONDITIONAL | PROJECT-CACHE | `checkpoint` invocation; provenance checkpoints, living verbatim session records, end-session continuation packages, and related continuity management | Current Constitution; File Versioning Instructions when applicable |
+| `Tier 2 General/CoSyn-Checkpoint-vC20.3.1.md` | CONDITIONAL | PROJECT-CACHE | `checkpoint` invocation; provenance checkpoints, living verbatim session records, end-session continuation packages, and related continuity management | Current Constitution; File Versioning Instructions when applicable |
 | `Tier 2 General/CoSyn-Work-Session-Management-vC20.3.2.md` | CONDITIONAL | PROJECT-CACHE | Consequential or continuity-sensitive work; the User-designated lead coordinates; Guppi is default only | Current Constitution; applicable lead persona; current indexed Tier 2 OBR when materially applicable; Git Repository Change Safety Protocol when relevant |
 | `Tier 2 General/CoSyn-Git-Repository-Change-Safety-Protocol-vC20.1.1.md` | CONDITIONAL | SESSION-ONLY | Git inspection or mutation, commits, branches, history, reset/push | — |
 | `Tier 2 General/CoSyn-File-Versioning-Instructions-vC20.2.1.md` | CONDITIONAL | PROJECT-CACHE | Creating or revising versioned files; canonical designation, lineage, version indexes, provenance | — |

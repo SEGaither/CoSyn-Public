@@ -3,15 +3,17 @@
 
 **Migration parent:** `SEGaither/CoSyn-Governance-System:Tier 2 General/CoSyn-Checkpoint-v19.1.1.md` at commit `601c68acb779e47e6293e479fe6d70a3da3a8c16`, blob `19ae70dcbb7b1c58f6d2bcf19d5edcc88fe07664`.
 **Source status:** RATIFIED / ACTIVE / CURRENT — user-authorized 2026-11-25; installed in canonical GitHub repository
-**Repository version:** vC20.2.1; prepared 2026-12-01. Source ratification and historical revision records retained. User adoption completed 2026-12-01; this successor does not displace the source by presence.
+**Repository version:** vC20.3.1; AI-authored, User-approved revision 2026-12-07. Original source ratification and User adoption on 2026-12-01 retained.
+**Immediate revision parent:** `SEGaither/CoSyn-Public:Tier 2 General/CoSyn-Checkpoint-vC20.2.1.md`, commit `824da60acdf9cb2cc1b743d861f6976a1a2cf16e`, blob `3938735e2273fe0f6d612a8d436eb8042c26d7dd`.
+**Revision basis:** User-approved EOS clarification separating project knowledge preservation from working-context initialization, following observed duplication in the Zero v14 end-session package. No other continuity function or package contract is changed.
 
-**Version:** vC20.2.1
+**Version:** vC20.3.1
 
-**Artifact:** `CoSyn-Checkpoint-vC20.2.1.md`
-**Filename version:** vC20.2.1 (generation 20; AI counter advanced; author counter preserved)
+**Artifact:** `CoSyn-Checkpoint-vC20.3.1.md`
+**Filename version:** vC20.3.1 (generation 20; AI counter advanced; author counter preserved)
 **Original ratified workflow revision:** 1.1.1  
 **Tier:** 2 — Cross-project operational workflow instructions  
-**Status:** RATIFIED / ACTIVE / CANONICAL — User adoption 2026-12-01
+**Status:** RATIFIED / ACTIVE / CANONICAL — User-authorized revision 2026-12-07
 **Date:** 2026-11-25  
 **Scope:** In-session provenance checkpoints, verbatim Markdown conversation records, and planned or forced session continuation  
 **Consolidation sources:** `cosyn-tier2-provenance-and-verbatim-record-management-v1.0.1.md`; `cgs-v17.0.0-tier2-general-end-session-package-prompt-v1.2.1-110126.md`  
@@ -98,6 +100,8 @@ Do not automatically generate a standalone provenance checkpoint or end-session 
 Use the latest applicable checkpoint as the primary working-state reference. Examine **earlier accessible checkpoints within the relevant session and project lineage** for material nonredundant decisions, findings, corrections, state changes, historical evidence, or open matters not retained in the latest checkpoint. Reconcile material gaps against accessible conversation evidence and authoritative project artifacts. Checkpoint version recency alone does not confer authority; resolve current state using source authority and user decisions.
 
 Consolidate repeated unchanged facts. Retain material historical evidence only where it explains current state, establishes provenance, prevents repeating completed work, or is necessary to continue reliably. Preserve significant superseded states with their supported transition when necessary; do not re-promote them as current. Preserve unresolved contradictions explicitly, rather than silently choosing an unsupported version.
+
+Preservation of project knowledge and initialization of working context are distinct objectives. Preserve material knowledge while minimizing initial context consumption through selective retrieval. Consolidate the Continuation State around the current objective, decisions, constraints and open matters rather than routinely embedding previous continuation states wholesale. The Resume Prompt and Continuation State establish initial working context; retain the other package members for integrity verification and selective reference as needed. Preserve necessary evidence and dependencies without imposing arbitrary size limits or requiring routine ingestion of historical material.
 
 A review can only cover accessible records. Identify unavailable checkpoints, sources, and reconciliation gaps where they materially affect fidelity. The end-session ZIP contains a snapshot of the latest verified living verbatim record. A separate standalone verbatim deliverable is not required unless selected; the mandatory ZIP member remains subject to actual accessibility and honest coverage reporting. The continuation state should not routinely load the full transcript.
 
