@@ -3,17 +3,19 @@
 
 **Migration parent:** `SEGaither/CoSyn-Governance-System:Tier 2 General/CoSyn-Checkpoint-v19.1.1.md` at commit `601c68acb779e47e6293e479fe6d70a3da3a8c16`, blob `19ae70dcbb7b1c58f6d2bcf19d5edcc88fe07664`.
 **Source status:** RATIFIED / ACTIVE / CURRENT — user-authorized 2026-11-25; installed in canonical GitHub repository
-**Repository version:** vC20.3.1; AI-authored, User-approved revision 2026-12-07. Original source ratification and User adoption on 2026-12-01 retained.
-**Immediate revision parent:** `SEGaither/CoSyn-Public:Tier 2 General/CoSyn-Checkpoint-vC20.2.1.md`, commit `824da60acdf9cb2cc1b743d861f6976a1a2cf16e`, blob `3938735e2273fe0f6d612a8d436eb8042c26d7dd`.
-**Revision basis:** User-approved EOS clarification separating project knowledge preservation from working-context initialization, following observed duplication in the Zero v14 end-session package. No other continuity function or package contract is changed.
+**Repository version:** vC20.4.1; AI-authored, User-ratified revision 2026-12-11. Parent vC20.3.1 is superseded. Original source ratification and User adoption on 2026-12-01 retained.
+**Historical revision parent:** `SEGaither/CoSyn-Public:Tier 2 General/CoSyn-Checkpoint-vC20.2.1.md`, commit `824da60acdf9cb2cc1b743d861f6976a1a2cf16e`, blob `3938735e2273fe0f6d612a8d436eb8042c26d7dd`.
+**Revision basis:** User-approved design to provide a paste-ready prompt for retrieving the saved EOS ZIP in a new session. No other continuity function or package contract is changed.
+**Immediate revision parent:** `SEGaither/CoSyn-Public:Tier 2 General/CoSyn-Checkpoint-vC20.3.1.md`, blob `04af39807045ef8c32bd55d9b2f031b0c828d4f8`.
+**Historical parent revision basis:** User-approved EOS clarification separating project knowledge preservation from working-context initialization, following observed duplication in the Zero v14 end-session package.
 
-**Version:** vC20.3.1
+**Version:** vC20.4.1
 
-**Artifact:** `CoSyn-Checkpoint-vC20.3.1.md`
-**Filename version:** vC20.3.1 (generation 20; AI counter advanced; author counter preserved)
+**Artifact:** `CoSyn-Checkpoint-vC20.4.1.md`
+**Filename version:** vC20.4.1 (generation 20; AI counter advanced; author counter preserved)
 **Original ratified workflow revision:** 1.1.1  
 **Tier:** 2 — Cross-project operational workflow instructions  
-**Status:** RATIFIED / ACTIVE / CANONICAL — User-authorized revision 2026-12-07
+**Status:** RATIFIED / ACTIVE / CANONICAL — User-authorized revision 2026-12-11
 **Date:** 2026-11-25  
 **Scope:** In-session provenance checkpoints, verbatim Markdown conversation records, and planned or forced session continuation  
 **Consolidation sources:** `cosyn-tier2-provenance-and-verbatim-record-management-v1.0.1.md`; `cgs-v17.0.0-tier2-general-end-session-package-prompt-v1.2.1-110126.md`  
@@ -133,7 +135,21 @@ Verify before delivery that:
 - The receiving-session instructions identify material evidence gaps and source conflicts before claiming readiness, without automatically reopening settled work.
 - The packaged verbatim record is based on the latest verified living lineage, new accessible dialogue is appended once, prior content is retained, and any historical coverage gaps are stated honestly. The receiving session is not directed to preload the complete transcript.
 
-Return the ZIP link, ZIP SHA-256, exact seven-file inventory, validation outcome, and material unresolved continuity defects only. A revised governing workflow artifact is separately supplied only when such a revision was explicitly authorized and actually made.
+Return the ZIP link, ZIP SHA-256, exact seven-file inventory, validation outcome, paste-ready resume prompt, and material unresolved continuity defects only. A revised governing workflow artifact is separately supplied only when such a revision was explicitly authorized and actually made.
+
+### 6.4 Paste-ready resume prompt
+
+Save the verified ZIP in ChatGPT Library when this capability is available. After you save the package, verify its saved identity.
+
+Provide a separate resume prompt in the conversation. Use the exact saved ZIP filename. Do not add a physical file to the seven-member package.
+
+Make the prompt ready to copy into a new session. Use this form:
+
+> Retrieve `<exact ZIP filename>` from my ChatGPT Library. Verify the seven-file inventory and six SHA-256 digests. Execute the enclosed New-Session Resume Prompt.
+
+Replace the placeholder with the actual filename. Include the Library file ID or path if necessary to distinguish files with the same name. Do not claim that the package is available in Library unless you have verified the save.
+
+If you cannot save the package in Library, report the limitation. If a verified alternative source is available, give a paste-ready prompt that identifies that source. Do not invent a retrieval route.
 
 ## 7. Forced conversation boundary
 
