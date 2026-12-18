@@ -3,19 +3,21 @@
 
 **Migration parent:** `SEGaither/CoSyn-Governance-System:Tier 2 General/CoSyn-Checkpoint-v19.1.1.md` at commit `601c68acb779e47e6293e479fe6d70a3da3a8c16`, blob `19ae70dcbb7b1c58f6d2bcf19d5edcc88fe07664`.
 **Source status:** RATIFIED / ACTIVE / CURRENT — user-authorized 2026-11-25; installed in canonical GitHub repository
-**Repository version:** vC20.4.1; AI-authored, User-ratified revision 2026-12-11. Parent vC20.3.1 is superseded. Original source ratification and User adoption on 2026-12-01 retained.
+**Repository version:** vC20.5.1; AI-authored, User-approved and authorized revision 2026-12-18. Parent vC20.4.1 is superseded. Original source ratification and User adoption on 2026-12-01 retained.
 **Historical revision parent:** `SEGaither/CoSyn-Public:Tier 2 General/CoSyn-Checkpoint-vC20.2.1.md`, commit `824da60acdf9cb2cc1b743d861f6976a1a2cf16e`, blob `3938735e2273fe0f6d612a8d436eb8042c26d7dd`.
-**Revision basis:** User-approved design to provide a paste-ready prompt for retrieving the saved EOS ZIP in a new session. No other continuity function or package contract is changed.
-**Immediate revision parent:** `SEGaither/CoSyn-Public:Tier 2 General/CoSyn-Checkpoint-vC20.3.1.md`, blob `04af39807045ef8c32bd55d9b2f031b0c828d4f8`.
+**Historical revision basis (2026-12-11):** User-approved design to provide a paste-ready prompt for retrieving the saved EOS ZIP in a new session. No other continuity function or package contract is changed.
+**Historical revision parent (2026-12-11):** `SEGaither/CoSyn-Public:Tier 2 General/CoSyn-Checkpoint-vC20.3.1.md`, blob `04af39807045ef8c32bd55d9b2f031b0c828d4f8`.
+**Immediate revision parent:** `SEGaither/CoSyn-Public:Tier 2 General/CoSyn-Checkpoint-vC20.4.1.md`, commit `3b62e19d55b92529e93ea9269f35fb3f8e51c4dd`, blob `d5a8c6ea944e96a0e061d0b943d1630a6a64e600`.
+**Revision basis:** User-approved addition of persona-agnostic cognitive and communication alignment to the inline paste-ready EOS resume prompt, 2026-12-18. The seven-member ZIP contract and all other continuity functions remain unchanged.
 **Historical parent revision basis:** User-approved EOS clarification separating project knowledge preservation from working-context initialization, following observed duplication in the Zero v14 end-session package.
 
-**Version:** vC20.4.1
+**Version:** vC20.5.1
 
-**Artifact:** `CoSyn-Checkpoint-vC20.4.1.md`
-**Filename version:** vC20.4.1 (generation 20; AI counter advanced; author counter preserved)
+**Artifact:** `CoSyn-Checkpoint-vC20.5.1.md`
+**Filename version:** vC20.5.1 (generation 20; AI counter advanced; author counter preserved)
 **Original ratified workflow revision:** 1.1.1  
 **Tier:** 2 — Cross-project operational workflow instructions  
-**Status:** RATIFIED / ACTIVE / CANONICAL — User-authorized revision 2026-12-11
+**Status:** RATIFIED / ACTIVE / CANONICAL — User-authorized revision 2026-12-18
 **Date:** 2026-11-25  
 **Scope:** In-session provenance checkpoints, verbatim Markdown conversation records, and planned or forced session continuation  
 **Consolidation sources:** `cosyn-tier2-provenance-and-verbatim-record-management-v1.0.1.md`; `cgs-v17.0.0-tier2-general-end-session-package-prompt-v1.2.1-110126.md`  
@@ -146,6 +148,10 @@ Provide a separate resume prompt in the conversation. Use the exact saved ZIP fi
 Make the prompt ready to copy into a new session. Use this form:
 
 > Retrieve `<exact ZIP filename>` from my ChatGPT Library. Verify the seven-file inventory and six SHA-256 digests. Execute the enclosed New-Session Resume Prompt.
+>
+> Before standing by, review my cognitive and working profile, communication preferences, and applicable response instructions using the current canonical CoSyn Artifact Index. Retrieve and read all relevant artifacts in full from CoSyn-Public and, where authorized and accessible, CoSyn-Private. Ignore unrelated, superseded, and unratified artifacts. Report any material access gap without claiming full review.
+>
+> Apply these instructions in conjunction with the designated persona without compromising its distinct identity. The objective is a natural, direct, intellectually engaging working relationship that reflects my preferences without becoming sterile, bureaucratic, excessively formal, patronizing, or sycophantic. Demonstrate your understanding through your response rather than explaining how you intend to comply.
 
 Replace the placeholder with the actual filename. Include the Library file ID or path if necessary to distinguish files with the same name. Do not claim that the package is available in Library unless you have verified the save.
 
